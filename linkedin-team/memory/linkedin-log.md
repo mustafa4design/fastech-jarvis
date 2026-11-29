@@ -2020,3 +2020,33 @@
 2. Without this, all LinkedIn automation (Messenger + Connection Sender) remains dead
 
 [2026-11-29 22:00 PKT] | Messenger | Scheduled check | LinkedIn proxy block Day 36 | 0 follow-ups sent | 0 DMs sent | Brad Johnson — 41 days since accept — task BLOCKED until egress unblocked
+
+---
+
+### 2026-11-29 19:10 PKT | Connection Sender — Scheduled Run
+
+**STOPPED — Same two persistent blockers (Day 36+ of block):**
+
+1. **No leads directory** — `linkedin-team/leads/` does not exist. Scout agent has NEVER been run. No connection-requests.json or leads.json available.
+
+2. **LinkedIn unreachable** — HTTP 000 (connection failed via proxy). linkedin.com is NOT in the egress allowlist for this cloud session. This has been the case since 2026-10-24.
+
+**Connections sent: 0**
+
+**Root cause:** Both blockers require Mustafa to take action. Cloud automation cannot reach LinkedIn and has no leads queue to work from regardless.
+
+**Action needed — MANUAL (Mustafa):**
+1. Add linkedin.com to your allowed domains: claude.ai → Settings → Capabilities → Network Access → add linkedin.com
+   OR send connections manually from your browser
+2. Run Scout agent to generate a leads queue in `linkedin-team/leads/YYYY-MM-DD/connection-requests.json`
+3. Available GREEN leads (Campaign 3 — DTC/Meta Ads, never contacted):
+   - Curtis Howland — linkedin.com/in/curtishowland
+   - Antonio Ventre — linkedin.com/in/antonioventre
+   - Austin Tanner — linkedin.com/in/austinttanner
+   - Estefania Freites — linkedin.com/in/estefaniafreites
+   - Carina McLeod — linkedin.com/in/carinamcleod
+   - Zach Schieffer — linkedin.com/in/zach-schieffer
+   - Ellad Kushnir — linkedin.com/in/elladkushnir
+   - Jack Robson — linkedin.com/in/jack-robson-4a62321b4
+
+[2026-11-29 19:10 PKT] | Connection Sender | STOPPED — leads dir missing + LinkedIn proxy block (Day 36+) | Sent: 0 | Skipped: 0 | Stopped early: yes — linkedin.com egress-blocked + no leads file
