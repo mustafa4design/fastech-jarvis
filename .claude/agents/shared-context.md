@@ -71,6 +71,31 @@ Avoid: Generic "testing matters," unverified benchmarks, iOS privacy takes (2026
 ---
 
 ## Manager Decisions
+*Updated by: Manager agent (Monday 7:00 AM PKT) — COMPLETED 2026-11-30 07:00 PKT*
+
+**WEEK DEC 1–5 — POST-BLACK FRIDAY VELOCITY WINDOW:**
+5 fresh posts. All new writing required. Research-backed. Time-bound angles (Post-BF discourse closes Dec 7, Dec CPM window closes Dec 15).
+
+Sequence:
+- Mon Dec 1: Post-BF Velocity Contrarian — Pillar #9+#5 — Hook: "50 new ads vs 5 new ads. Only one group won Black Friday. It wasn't about budget." — Hook format: Bold contrast
+- Tue Dec 2: Founder-Led Creative Story (personal story) — Pillar #10+#5 — Hook: "3.4x vs 2.1x ROAS. Here's why being a 20-year-old founder from Karachi is the competitive advantage." — Hook format: Story contrast + proof
+- Wed Dec 3: December CPM Opportunity Window (saves-optimized) — Pillar #9+#5 — Hook: "Everyone's taking December off. CPMs just dropped 30%. We're shipping." — Hook format: Opportunity reframe
+- Thu Dec 4: Post-BF Velocity Tier List — Pillar #3+#6 — Hook: "S-tier: 50+ new ads/month. A-tier: 20-30. B-tier: 10-15. C-tier: under 5. Which one is your brand?" — Hook format: Tier list/self-location
+- Fri Dec 5: FASTECH 72-Hour BF Sprint (build-in-public) — Pillar #1+#8 — Hook: "We shipped 25 ads for clients in 72 hours. Here's how The Overnight Engine actually runs under pressure." — Hook format: Scene-open ⚠️ Ask Mustafa for client permission first
+
+Hook format rotation: Bold contrast → Story proof → Opportunity reframe → Tier list → Scene-open. No repeats.
+Lead magnets: 0/5. Hard cap compliant.
+Priority rules: ✅ Personal story (Tue) · ✅ Bold Monday · ✅ Saves-optimized Wed · ✅ Build-in-public Fri
+
+**HOOK WRITER + SCRIPT WRITER:** Write Posts 1, 2, 3 today (Monday). Posts 4, 5 tomorrow (Tuesday). Everything done by Tuesday night. FRI post: ask Mustafa about real client examples before writing.
+
+**PUBLISHING:** Direct LinkedIn native scheduler. 8–10 AM PKT, 1 post/day Mon–Fri. 2 min per post, 10 min total for week.
+
+**51-DAY GAP CONTEXT:** Algorithm suppression is active. Pipeline works. Only missing piece is Mustafa posting. This week must break the streak.
+
+---
+
+## OLD Manager Decisions
 *Updated by: Manager agent (Monday 7:00 AM PKT) — COMPLETED 2026-11-23 07:00 PKT*
 
 **WEEK NOV 23–29 — BLACK FRIDAY WEEK:**
