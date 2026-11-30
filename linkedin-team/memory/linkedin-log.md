@@ -2078,3 +2078,31 @@
    - Jack Robson — linkedin.com/in/jack-robson-4a62321b4
 
 [2026-11-29 19:10 PKT] | Connection Sender | STOPPED — leads dir missing + LinkedIn proxy block (Day 36+) | Sent: 0 | Skipped: 0 | Stopped early: yes — linkedin.com egress-blocked + no leads file
+
+---
+
+### 2026-11-30 19:13 PKT | Connection Sender — Scheduled Run
+
+**STOPPED — Both persistent blockers still active (Day 37 of block):**
+
+1. **No leads directory** — `linkedin-team/leads/` does not exist. Scout agent has never been run. No connection-requests.json or leads.json available.
+
+2. **LinkedIn unreachable** — linkedin.com is not in the egress allowlist for this cloud session. Persistent block since 2026-10-24 (Day 37). Cannot navigate to any LinkedIn URL from cloud.
+
+**Connections sent: 0**
+
+**Action needed — MANUAL (Mustafa):**
+1. **Permanent fix (required to unblock ALL automation):** claude.ai → Settings → Capabilities → Network → add linkedin.com to allowed domains
+2. Run Scout agent to generate a new leads queue (`linkedin-team/leads/YYYY-MM-DD/connection-requests.json`)
+3. Send connection requests manually from your browser — GREEN leads waiting (Campaign 3):
+   - Curtis Howland — linkedin.com/in/curtishowland
+   - Antonio Ventre — linkedin.com/in/antonioventre
+   - Austin Tanner — linkedin.com/in/austinttanner
+   - Estefania Freites — linkedin.com/in/estefaniafreites
+   - Carina McLeod — linkedin.com/in/carinamcleod
+   - Zach Schieffer — linkedin.com/in/zach-schieffer
+   - Ellad Kushnir — linkedin.com/in/elladkushnir
+   - Jack Robson — linkedin.com/in/jack-robson-4a62321b4
+4. **Brad Johnson** (accepted 2026-10-19, now 42 days ago) — initial DM still UNSENT. Lead is cold.
+
+[2026-11-30 19:13 PKT] | Connection Sender | STOPPED — leads dir missing + LinkedIn proxy block (Day 37) | Sent: 0 | Skipped: 0 | Stopped early: yes — linkedin.com egress-blocked + no leads file
