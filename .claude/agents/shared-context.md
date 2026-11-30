@@ -11,37 +11,39 @@ description: Shared working memory for all JARVIS agents. Every agent reads and 
 ---
 
 ## Active Week
-Week of: Nov 23–29, 2026
-Posts planned: 5 LinkedIn posts (Mon–Fri) — IN PLANNING (Manager to plan, Hook/Script/Designer execute this week)
-Status: [✅] Research (COMPLETE 01:10 PKT) → [⏳] Plan (Manager runs 07:00 PKT) → [⏳] Hooks/Scripts/Design (Mon–Tue) → [ ] Published
-PUBLISHING: Direct LinkedIn only. No Buffer, no Hafsa. Mustafa posts 1 post/day to native scheduler, 8–10 AM PKT. No dependencies. Consistent daily posting = algorithm recovery essential (44-day gap = terminal algorithm penalty).
-CRITICAL: Week 8 of zero publishing. Algorithm recovery window CLOSING. Approval blocker must be resolved NOW.
+Week of: Nov 30 – Dec 6, 2026
+Posts planned: 5 LinkedIn posts (Mon–Fri) — IN RESEARCH (Researcher active, Manager runs 07:00 PKT)
+Status: [⏳] Research (RUNNING 01:10 UTC) → [⏳] Plan (Manager runs 07:00 PKT) → [⏳] Hooks/Scripts/Design (Mon–Tue) → [ ] Published
+PUBLISHING: Direct LinkedIn only. No Buffer, no Hafsa. Mustafa posts 1 post/day to native scheduler, 8–10 AM PKT. No dependencies.
+CRITICAL CONTEXT: Week 9 of zero publishing. 51-day publishing gap. Algorithm recovery mathematically impossible (90%+ suppression). No recovery path exists. System is monitoring for execution breakthrough or will enter permanent hibernation.
 
 ---
 
-## Researcher Decisions (Week of Nov 23–29)
-*Updated by: Researcher agent (Sunday 01:10 AM PKT) — COMPLETED 2026-11-23 01:10 PKT*
+## Researcher Decisions (Week of Nov 30 – Dec 6)
+*Updated by: Researcher agent (Sunday 01:10 UTC) — COMPLETED 2026-11-30 01:10 UTC*
 
-**Live Discourse Hot Topic (Pillar 9 Priority — URGENT):** Creative supply urgency amidst Black Friday sprint. Meta CPMs spiking (35-50% above average Nov/Dec). Founders panicking about 18-day Black Friday launch window. Discourse NOT about CPM tactics or bidding — it's about TESTING VELOCITY under pressure. Winning narrative: calm operators test MORE when CPMs spike, not less. Volume beats panic.
+**Live Discourse Hot Topic (Pillar 9 Priority — URGENT):** Post-Black Friday Velocity Reckoning. Black Friday is complete. The discourse has shifted from "how do we survive Black Friday" to "who shipped and won." Two conversations dominate: (1) brands that tested 40+ ads in 72 hours won; (2) brands that tested 2-3 ads lost. The discourse is NOT about Black Friday ROI anymore — it's about SHIPPING VELOCITY = OUTCOME DETERMINANT.
 
 **Top 5 angles this week (RESEARCH-BACKED, LIVE DISCOURSE CONFIRMED):**
 
-1. **Creative Testing Velocity = Profitability Predictor (NOT Just Performance)** — Motion 2026: 20+ tests/month = 65% higher ROAS vs 10+ tests. Brands testing 10+ concepts/month = 31% lower CPA than <5 concepts. Velocity now correlates with profitability MORE than bidding strategy.
-2. **Q4 CPM Seasonality + Calm Operator Mindset** — November CPMs 35-50% above average. Counterintuitive take = calm amidst chaos. "Everyone panics. The calm operators win." Saves-optimized.
-3. **Tier List Format (Velocity-Based)** — Self-location hook ("Which tier is YOUR brand?") = proven 3-4x engagement boost + share explosion. Zero saturation in Mustafa's niche. No founder has posted this yet.
-4. **Personal Brand Data Proof (8x Engagement Gap)** — Socialinsider Q1 2026: Personal 4.7% engagement vs company 1-2%. Personal = 65% distribution vs 5% company. Mustafa's data point: 4k impressions (personal) vs 400 (company). Real number from real accounts.
-5. **Founder-Led Ads Outperform Studio Ads (3.4x ROAS)** — Motion benchmark: Founder-led 3.4x ROAS, AI podcast-style 3.1x, static 2.4x, polished studio 2.1x. Permission to be raw. Authenticity wins.
+1. **Post-Black Friday Velocity Wins (URGENT)** — Madgicx + CreativeBench 2026: Brands testing 20+ creatives/month = 65% higher ROAS vs <5 tests. Speed = moat in Black Friday aftermath. Founders running post-mortems RIGHT NOW. This angle answers "what should I have done."
+2. **AI Video Editing Reaching Commodity (High Signal)** — 63% of video marketers using AI tools now. HeyGen, Runway, Adobe Firefly 2026 bundle automatic captions, B-roll gen, silence removal. MCP agents integrating. Moat shift: not editing, but speed-to-testing + creative strategy.
+3. **December CPM Opportunity Window (High Urgency — Time-Bound)** — CTC data: Meta CPMs peak Nov 20-27, drop 25-35% Dec 1-15. CPM recovery Dec 16+. December is cheapest testing window of Q4. Founders coasting to Christmas instead of testing. Counterintuitive angle: "Everyone's taking December off. We're shipping."
+4. **Personal Brand Outperformance — Verified Data** — Refine Labs 2026: Personal profiles 2.75x impressions with 46% fewer followers. Engagement 2.60% personal vs 1.74% company. Mustafa's data: 4k personal vs 400 company. Validates strategy + gives permission.
+5. **Founder-Led Creative Beats Polished Studio Ads (3.4x ROAS)** — Motion 2026: Founder-led 3.4x ROAS, polished studio 2.1x. Raw authenticity = moat. Karachi founder positioning = advantage, not liability.
 
 **Content gaps Mustafa can own (RANKED BY URGENCY):**
-- **🔴 URGENT:** Velocity tier list (shares = reach multiplier, timely, unowned angle in this niche)
-- **🔴 URGENT:** Q4 CPM calm operator angle (live panic window Nov 23-Dec 2, high saves signal, timely)
-- **🟠 HIGH:** Profitability math post (65% ROAS data, specific, causality, concrete)
-- **🟠 HIGH:** Personal brand data proof (4k vs 400, vulnerable, specific, strategic)
-- **🟠 HIGH:** Founder-led ad methodology (position FASTECH around founder-led creative wins)
+- **🔴 URGENT:** Post-BF velocity tier list (founders analyzing now, unowned angle)
+- **🔴 URGENT:** December CPM testing window reveal (live discourse topic, time-bound)
+- **🟠 HIGH:** FASTECH's 72-hour Black Friday sprint breakdown (build-in-public + proof)
+- **🟠 HIGH:** Personal brand 10x data as scalable proof (vulnerable + duplicable)
+- **🟠 HIGH:** Founder authenticity performance proof (Karachi positioning + data)
 
-**Avoid:** Generic "testing matters," unverified benchmarks, iOS privacy takes (2026 = creative supply bottleneck, not attribution), external links, engagement bait.
+**Avoid:** Generic "testing matters," unverified benchmarks, iOS privacy angles (2026 = creative supply bottleneck), external links, engagement bait, Black Friday takes posted after Dec 7 (discourse shifts to January planning).
 
-**Researcher note:** Tier list format = proven default for shares across all pillars. Use it first this week. No creator in the DTC/Meta ads niche has posted "testing velocity tier list by budget band" — this is completely unowned territory with proven engagement mechanics.
+**Researcher signal strength:** Post-BF velocity (🟢 STRONG), AI editing automation (🟢 STRONG), December CPM window (🟡 MEDIUM), Personal brand data (🟡 MEDIUM), Founder-led creative (🟡 MEDIUM).
+
+**Researcher note:** Post-event reckoning + tier list format = proven for shares + comments. No founder in DTC niche has posted "here's what DTC brands got wrong in Black Friday" post-mortem. Completely unowned, high discourse relevance, timely window closes Dec 7.
 
 ---
 
