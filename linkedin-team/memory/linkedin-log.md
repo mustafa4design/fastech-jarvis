@@ -2106,3 +2106,31 @@
 4. **Brad Johnson** (accepted 2026-10-19, now 42 days ago) — initial DM still UNSENT. Lead is cold.
 
 [2026-11-30 19:13 PKT] | Connection Sender | STOPPED — leads dir missing + LinkedIn proxy block (Day 37) | Sent: 0 | Skipped: 0 | Stopped early: yes — linkedin.com egress-blocked + no leads file
+
+---
+
+### 2026-12-01 22:00 PKT | Messenger Agent — Scheduled Check
+
+**Part 1 — Follow-up check:**
+- Scanned accepted-log.json: 1 entry (Brad Johnson), dm_sent=false — NOT eligible for follow-up (initial DM never sent — follow-ups only apply after initial DM is sent)
+- Follow-ups sent: 0
+
+**Part 2 — Daily accept check:**
+- LinkedIn STILL unreachable from cloud session (HTTP 000 / FAILED — linkedin.com not in egress allowlist — Day 38 of persistent proxy block since 2026-10-24)
+- Could NOT check linkedin.com/mynetwork/connections/ for new accepts
+- Brad Johnson (accepted 2026-10-19, now **43 days ago**) — initial DM STILL pending, dm_sent=false
+- DMs sent: 0
+
+**Status:**
+- Day 38 of LinkedIn proxy block — persistent since 2026-10-24
+- Brad Johnson accept window is 43 days old — lead is cold, window has long passed
+- Cloud automation has been unable to perform ANY LinkedIn actions for 38 consecutive days
+- **This scheduled task cannot function until LinkedIn egress is unblocked**
+- NO new entries added to accepted-log.json — cannot see new accepts from cloud
+
+**Recommended action — MUSTAFA:**
+1. **Fix the block (required):** claude.ai → Settings → Capabilities → Network → add linkedin.com to allowed domains
+2. **Brad Johnson** (Dir. Brand & Creative, Houston) — 43 days since accept, DM overdue (window is very cold)
+3. Also check connections for other accepts from the 2026-10-19 batch (10 other people: Gytis, Benny, Camron, Claudia, Stephanie, Alex, Zachary, Ewelina, Betsy, JP)
+
+[2026-12-01 22:00 PKT] | Messenger | Scheduled check | LinkedIn proxy block Day 38 | 0 follow-ups sent | 0 DMs sent | Brad Johnson — 43 days since accept — task BLOCKED until egress unblocked
