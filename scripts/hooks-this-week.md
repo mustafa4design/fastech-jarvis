@@ -299,3 +299,95 @@ No formula repeated. Zero banned words. No AI tells.
 ---
 
 *Updated: 2026-11-23 08:00 PKT | Hook Writer agent | 1 topic, 10 options, 3 survivors, 1 final pick*
+
+---
+
+# HOOKS THIS WEEK — Dec 1–5, 2026 (TUESDAY — POSTS 4 + 5)
+
+**Generated:** 2026-12-01 08:00 PKT by Hook Writer agent
+**Platform:** LinkedIn ONLY
+**Posts written today:** 4 (Thu Dec 4) + 5 (Fri Dec 5)
+**Formula rotation:** Tier list / self-location (Post 4) → Scene-open / build-in-public (Post 5)
+
+---
+
+## POST 4 (THU DEC 4) — POST-BF VELOCITY TIER LIST
+
+**TOPIC:** Post-Black Friday creative velocity tier list — which brands won and why
+**PLATFORM:** LinkedIn
+**CONTENT PILLAR:** #3 (Ad teardowns) + #6 (Results/proof)
+**HOOK FORMULA:** Tier list / self-location (#6) — proven 150+ comment format, share multiplier
+
+---
+
+HOOK OPTION 01: "S-tier: 50+ new ads/month. A-tier: 20-30. B-tier: 10-15. C-tier: under 5. Which one is your brand?"
+HOOK OPTION 02: "Post-Black Friday reality check: the brands at S-tier were shipping 50+ new ads. The ones at C-tier were shipping 5."
+HOOK OPTION 03: "Every DTC brand thinks they're at A-tier. The post-Black Friday data says most are B or C."
+HOOK OPTION 04: "Creative velocity tier list — post-Black Friday edition. Which group won?"
+HOOK OPTION 05: "S-tier brands shipped 50+ new creatives last month. C-tier brands shipped 5. Black Friday results match the tier list exactly."
+HOOK OPTION 06: "50+ ads/month vs 5 ads/month. Black Friday just proved which tier actually wins."
+HOOK OPTION 07: "What tier is your DTC brand at? Not revenue tier. Ad testing velocity tier."
+HOOK OPTION 08: "After Black Friday, one thing is confirmed: creative velocity tier predicts outcome more than budget."
+HOOK OPTION 09: "Your Black Friday results aren't about spend. They're about which tier this list puts you in."
+HOOK OPTION 10: "Post-BF data confirmed: S-tier brands (50+/month) crushed. C-tier brands (under 5) got crushed."
+
+---
+
+**TOP 3:**
+Hook #01: "S-tier: 50+ new ads/month. A-tier: 20-30. B-tier: 10-15. C-tier: under 5. Which one is your brand?" — pure self-location, upgraded post-BF numbers, reader places their brand before clicking see more
+Hook #05: "S-tier brands shipped 50+ new creatives last month. C-tier brands shipped 5. Black Friday results match the tier list exactly." — ties live BF context to tier data, contrast is explicit
+Hook #09: "Your Black Friday results aren't about spend. They're about which tier this list puts you in." — post-BF urgency framing, reframes the reader's own outcome, creates forward pull
+
+**FINAL PICK:** Hook #01
+**REASON:** Self-location is built into the hook itself. Reader reads S/A/B/C with specific numbers and immediately places their brand — before clicking "see more." Manager pre-approved. Proven 150+ comment format. No "I" at start. Post-BF upgraded numbers (50+ tier) match current discourse.
+
+---
+
+## POST 5 (FRI DEC 5) — FASTECH 72-HOUR SPRINT
+
+**TOPIC:** FASTECH 72-hour Black Friday production sprint — Overnight Engine reveal
+**PLATFORM:** LinkedIn
+**CONTENT PILLAR:** #1 (The Overnight Engine) + #8 (Build-in-public)
+**HOOK FORMULA:** Scene-open / live moment — specific timestamps + volume proof
+**⚠️ FLAG:** No specific client names used. Mustafa must confirm real example before publishing. Post written around FASTECH production process only.
+
+---
+
+HOOK OPTION 01: "We shipped 25 ads for clients in 72 hours. Here's how The Overnight Engine actually runs under pressure."
+HOOK OPTION 02: "Client sends the brief at 11 PM. The finished ad lands by 5 AM. During Black Friday, we did this 25 times."
+HOOK OPTION 03: "72 hours. 25 ads. Zero missed deliveries. Here's what The Overnight Engine looks like under real pressure."
+HOOK OPTION 04: "Black Friday 2026: 72 hours of continuous production. 25 finished ads delivered. Here's the system."
+HOOK OPTION 05: "No DTC brand wants to hear this, but: the ads that won Black Friday were briefed on Wednesday."
+HOOK OPTION 06: "What 72 hours of non-stop production looks like from the inside. Black Friday, The Overnight Engine, real numbers."
+HOOK OPTION 07: "25 Black Friday ads in 72 hours. Each one briefed, edited, QA'd, and delivered. Here's the sprint breakdown."
+HOOK OPTION 08: "Everyone talks about Black Friday spend. Nobody talks about the production ops that made the winning creatives."
+HOOK OPTION 09: "Brief arrives at 11 PM. Finished ad is in their drive at 5 AM. Here's how that happens."
+HOOK OPTION 10: "The Overnight Engine ran 24/7 for 72 hours straight over Black Friday. Here's what the inside looked like."
+
+---
+
+**TOP 3:**
+Hook #02: "Client sends the brief at 11 PM. The finished ad lands by 5 AM. During Black Friday, we did this 25 times." — scene-open with hard timestamps, Overnight Engine mechanic clear in one sentence, "25 times" = volume proof, no "I" at start
+Hook #07: "25 Black Friday ads in 72 hours. Each one briefed, edited, QA'd, and delivered. Here's the sprint breakdown." — bold production numbers, process transparency, "Here's the sprint breakdown" creates forward pull
+Hook #09: "Brief arrives at 11 PM. Finished ad is in their drive at 5 AM. Here's how that happens." — distills the Overnight Engine to its simplest form, timestamps tell the story without claiming
+
+**FINAL PICK:** Hook #02
+**REASON:** Scene-open with the most specific timestamps in the set. "11 PM brief → 5 AM delivery" is the Overnight Engine thesis in one sentence — reader gets the core value prop before clicking. "25 times" converts a one-off into a proven system. No "I" at start. Creates immediate curiosity about how the system works.
+
+---
+
+## HOOK FORMULA ROTATION — DEC 1–5
+
+| Day | Formula Used | Final Hook |
+|-----|-------------|------------|
+| Mon | Bold contrast (#1) | "50 new ads vs 5 new ads. Only one group won Black Friday. It wasn't about budget." |
+| Tue | Story contrast + proof (#8) | "3.4x vs 2.1x ROAS. Here's why being a 20-year-old founder from Karachi is the competitive advantage." |
+| Wed | Opportunity reframe (#5) | "Everyone's taking December off. CPMs just dropped 30%. We're shipping." |
+| Thu | Tier list / self-location (#6) | "S-tier: 50+ new ads/month. A-tier: 20-30. B-tier: 10-15. C-tier: under 5. Which one is your brand?" |
+| Fri | Scene-open / build-in-public | "Client sends the brief at 11 PM. The finished ad lands by 5 AM. During Black Friday, we did this 25 times." |
+
+No formula repeated. Zero banned words. No AI tells. Post 5 awaiting Mustafa client confirmation before publishing.
+
+---
+
+*Updated: 2026-12-01 08:00 PKT | Hook Writer agent | 2 topics (Posts 4+5), 20 options, 6 survivors, 2 final picks*

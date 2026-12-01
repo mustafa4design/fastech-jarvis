@@ -146,7 +146,15 @@ Priority rules: ✅ Personal story (Tue), ✅ Bold Monday, ✅ Saves-optimized W
 ---
 
 ## Hook Writer Decisions
-*Updated by: Hook Writer agent — COMPLETED 2026-11-09 08:00 PKT | Friday hook updated 2026-11-16 08:00 PKT | Black Friday hook added 2026-11-23 08:00 PKT*
+*Updated by: Hook Writer agent — COMPLETED 2026-11-09 08:00 PKT | Friday hook updated 2026-11-16 08:00 PKT | Black Friday hook added 2026-11-23 08:00 PKT | Dec 1-5 Posts 4+5 added 2026-12-01 08:00 PKT*
+
+**DEC 1–5 ADDITIONS (TUESDAY — Posts 4+5):**
+
+POST 4 (Thu Dec 4) — Post-BF Velocity Tier List. NEW — Hook: "S-tier: 50+ new ads/month. A-tier: 20-30. B-tier: 10-15. C-tier: under 5. Which one is your brand?" Formula: Tier list / self-location (#6). 10 options generated, 3 filtered, 1 final. Post-BF upgraded numbers. Manager pre-approved format. File: scripts/hooks-this-week.md
+
+POST 5 (Fri Dec 5) — FASTECH 72-Hour Sprint. NEW — Hook: "Client sends the brief at 11 PM. The finished ad lands by 5 AM. During Black Friday, we did this 25 times." Formula: Scene-open / build-in-public. 10 options generated, 3 filtered, 1 final. ⚠️ Awaiting Mustafa client confirmation before publishing. File: scripts/hooks-this-week.md
+
+⚠️ PIPELINE GAP NOTE: No log entry found for Monday Nov 30 pipeline run. Posts 1-3 (Mon/Tue/Wed Dec 1-3) may be missing. Mustafa must confirm before Wednesday publisher run.
 
 Generated 10 hook options per topic, filtered to top 3, picked 1 final per post. Formula rotation confirmed — no repeats.
 
@@ -177,7 +185,11 @@ Full file: scripts/hooks-this-week.md
 ---
 
 ## Script Writer Decisions
-*Updated by: Script Writer agent — COMPLETE 2026-11-09 08:00 PKT | Friday script added 2026-11-16 08:00 PKT | Black Friday script added 2026-11-23 08:00 PKT*
+*Updated by: Script Writer agent — COMPLETE 2026-11-09 08:00 PKT | Friday script added 2026-11-16 08:00 PKT | Black Friday script added 2026-11-23 08:00 PKT | Dec 1-5 Posts 4+5 added 2026-12-01 08:00 PKT*
+
+DEC 1–5 addition (Tuesday — Posts 4+5):
+- Post 4 (Thu Dec 4) — Post-BF Velocity Tier List. NEW — Hook: "S-tier: 50+ new ads/month. A-tier: 20-30. B-tier: 10-15. C-tier: under 5. Which one is your brand?" Tier list self-location format. Scene: S-tier brands course-correcting mid-BF campaign, C-tier watching single campaign die. Realization: gap is creative volume not quality. Reframe: Overnight Engine = 40+ tests/month vs standard 6. Question: does your creative partner have capacity to move you up a tier? ~175 words. File: scripts/posts-ready/dec4-thu-tierlist-linkedin.md
+- Post 5 (Fri Dec 5) — FASTECH 72-Hour Sprint. NEW — Hook: "Client sends the brief at 11 PM. The finished ad lands by 5 AM. During Black Friday, we did this 25 times." Scene: Karachi timezone = 10hr advantage, brief broken down at midnight PKT, edit in progress 2 AM, QA at 4 AM, delivery 5 AM EST. Reframe: speed is architecture not promise, Overnight Engine = 10-hour production window timezone makes possible. ~215 words. ⚠️ Written around FASTECH process only — no specific client names. Mustafa must confirm real example before publishing. File: scripts/posts-ready/dec5-fri-overnight-linkedin.md
 
 NOV 23–29 addition:
 - Post 5 (Fri Nov 27) — Black Friday Live. NEW — Hook: "It's Black Friday. The ads winning today were written last night." Scene: DTC brand, 11 PM brief, 5 AM delivery. Realization: whoever ships first wins. Reframe: speed = moat, not budget or platform hacks. Question: "What did your brand launch today?" ~160 words. Overnight Engine reveal. No specific client examples — FASTECH production process only. File: scripts/posts-ready/nov27-fri-blackfriday-linkedin.md
@@ -195,7 +207,11 @@ Voice checklist: ✅ Short sentences · ✅ No banned words · ✅ Young founder
 ---
 
 ## Designer Decisions
-*Updated by: Designer agent — COMPLETE 2026-11-09 08:30 PKT | Friday brief added 2026-11-16 08:00 PKT | Black Friday brief added 2026-11-23 08:00 PKT*
+*Updated by: Designer agent — COMPLETE 2026-11-09 08:30 PKT | Friday brief added 2026-11-16 08:00 PKT | Black Friday brief added 2026-11-23 08:00 PKT | Dec 1-5 Posts 4+5 added 2026-12-01 08:00 PKT*
+
+DEC 1–5 addition (Tuesday — Posts 4+5):
+- Post 4 (Thu Dec 4) — Post-BF Velocity Tier List. NEW — Cover: "WHICH TIER IS YOUR BRAND?" Subtitle: "S · A · B · C · post-Black Friday". Stacked tier rows, cyan glow brightest on S-tier fading to C. Pure typography, no photography. GPT prompt included. File: design/briefs/dec4-thu-tierlist-design-brief.md
+- Post 5 (Fri Dec 5) — Overnight Engine Sprint. NEW — Cover: "11 PM → 5 AM" (period intentional). Subtitle: "The Overnight Engine · Black Friday Sprint". Minimal timeline with two anchor timestamps. Cyan glow on arrow/connector. Calm operator energy — no chaos graphics, pure typography. GPT prompt included. File: design/briefs/dec5-fri-overnight-design-brief.md
 
 NOV 23–29 addition:
 - Post 5 (Fri Nov 27) — Black Friday Live. NEW — Cover: "WRITTEN LAST NIGHT." (period intentional). Subtitle: "The Overnight Engine · Black Friday". Pure black #020810 bg, white Montserrat Black 900, cyan glow #00e5ff. Inverts the Black Friday red/orange energy — calm operator in the storm. GPT image prompt included. File: design/briefs/nov27-fri-blackfriday-design-brief.md
@@ -259,6 +275,7 @@ Once Manager completes plan:
 ---
 
 ## Historical Log (Recent)
+[2026-12-01 08:00 PKT] Content pipeline (Tuesday). Posts 4+5 written for Dec 1-5 week. Hooks, scripts, design briefs complete. Files: dec4-thu-tierlist-linkedin.md + dec5-fri-overnight-linkedin.md + 2 design briefs. ⚠️ No log entry for Monday Nov 30 run — posts 1-3 may be missing. Mustafa must confirm before Wednesday publisher run.
 [2026-11-10 08:00 PKT] Tuesday pipeline check-in. Posts 4+5 confirmed ready (written Monday ahead of schedule). All 5 scripts + 5 briefs complete. Slack status posted to #jarvis-hq, #scripts, #design.
 [2026-11-09 06:40 PKT] Researcher scan complete. 5 viral trends, 8+ hooks, 3+ opportunities identified. Shared-context updated. Pending Manager plan.
 [2026-11-07 20:00 PKT] Analyst report: CRITICAL FAILURE. Zero posts Nov 2–6. Hafsa unresponsive 31 days. Algorithm penalty severe. Direct LinkedIn recommendation ignored.
