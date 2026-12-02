@@ -163,3 +163,24 @@ Buffer permanently offline. All 5 posts delivered to #scripts as of 2026-11-18 0
 
 **PUBLISHING NOTE:**
 All 5 posts delivered to #scripts + #jarvis-hq as of 2026-11-25 07:00 PKT. Direct LinkedIn posting required. This is the final window for recovery — 5 consecutive daily posts (Mon–Fri Nov 23–27) can reset algorithm suppression if published immediately. Current gap: 50+ days. Each additional day of delay = increased algorithm penalty. Mustafa must approve + publish all 5 TODAY/TOMORROW or brand recovery is impossible.
+
+---
+
+## WEEK OF DEC 1–5, 2026 — PARTIAL BATCH + BLOCKER
+
+**STATUS: ⚠️ PARTIAL BATCH · 2026-12-03 07:00 PKT (Wednesday Publisher delivery)**
+
+**CRITICAL BLOCKER:** Posts 1–3 for Mon–Wed (Dec 1–3) NOT WRITTEN. Only Posts 4–5 (Thu–Fri) ready.
+
+**READY FOR DELIVERY — 2 of 5 POSTS:**
+- [2026-12-03 07:00 PKT] | LinkedIn | "Post-BF Velocity Tier List" (Post 4 — Thu Dec 4) | Pillar #3+#6 (Ad teardowns + Results proof) | Scheduled: Thu Dec 4 · 8:00 AM PKT | Status: Ready for publishing
+- [2026-12-03 07:00 PKT] | LinkedIn | "FASTECH 72-Hour Black Friday Sprint" (Post 5 — Fri Dec 5) | Pillar #1+#8 (Overnight Engine + Build-in-public) | Scheduled: Fri Dec 5 · 8:00 AM PKT | Status: Ready for publishing | ⚠️ Awaiting Mustafa client confirmation
+
+**MISSING — 3 of 5 POSTS:**
+- Mon Dec 1: Post-BF Velocity Contrarian (Topic: "Brands That Shipped Won") — Script NOT WRITTEN
+- Tue Dec 2: Founder-Led Creative Story (Topic: "3.4x vs 2.1x ROAS") — Script NOT WRITTEN
+- Wed Dec 3: December CPM Opportunity (Topic: "Everyone's taking December off") — Script NOT WRITTEN
+
+**ROOT CAUSE:** Manager plan created Nov 30. Posts 4–5 written successfully Dec 1 (confirmed in log). Posts 1–3 writing cycle (scheduled for Mon Dec 1) did not complete. No log entry for Mon morning pipeline run.
+
+**PUBLISHER ACTION:** Partial batch flagged. Pipeline ON HOLD for Mon–Wed content completion.
