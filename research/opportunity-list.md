@@ -1,5 +1,12 @@
 # Content Gaps — Week of Nov 30 – Dec 6, 2026
 **Researcher Updated:** 2026-11-30 01:10 UTC
+
+---
+
+## Analyst Recommendation (Dec 5)
+**[2026-12-05] CRITICAL:** Content production pipeline failing at Script Writer stage (Posts 1–3 never written despite Manager plan). Recovery depends on (1) completing Posts 1–3 for Dec 1–5 retroactively or (2) Monday Dec 8 fresh start with Posts 1–5 fully written Mon–Tue. Recommend retroactive completion TODAY if Mustafa ready, or fresh hard restart Monday. Algorithm window closed — urgency is psychological, not mathematical.
+
+---
 **Opportunities Mustafa Can Own — Prioritized by Urgency**
 
 ## TIER 1: IMMEDIATE OPPORTUNITIES (This Week, Dec 1-7)
