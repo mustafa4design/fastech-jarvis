@@ -2331,3 +2331,30 @@
 [2026-12-05 22:00 PKT] | Messenger | Scheduled check | LinkedIn proxy block Day 42 | 0 follow-ups sent | 0 DMs sent | Brad Johnson — 47 days since accept — task BLOCKED until egress unblocked
 
 ---
+
+---
+
+### 2026-12-05 19:10 PKT | Connection Sender — Scheduled Run
+
+**STEP 1 — DEDUP CHECK:** Read linkedin-log.md and accepted-log.json. Accepted log has 1 entry (Brad Johnson).
+
+**STEP 2 — LOAD LEAD LIST:** `linkedin-team/leads/` directory does not exist — no leads folder present.
+
+**TARGET LIST:** Empty — no leads available to process.
+
+**STEP 3 — LINKEDIN REACHABILITY:** linkedin.com is STILL unreachable from cloud (HTTP 000 — egress blocked, Day 42 — persistent since 2026-10-24).
+
+**Result:**
+- Connections sent: 0
+- Connections skipped: 0
+- Stopped early: Yes — no leads file + linkedin.com egress-blocked (Day 42)
+
+**Action needed — MUSTAFA (Day 42 of same block):**
+1. **Fix the block (required to unblock ALL automation):** claude.ai → Settings → Capabilities → Network → add linkedin.com to allowed domains
+2. Run Scout agent to generate a new leads queue (`linkedin-team/leads/YYYY-MM-DD/connection-requests.json`)
+3. Send connection requests manually until automation is unblocked — pending leads from Campaign 3:
+   - Curtis Howland, Antonio Ventre, Austin Tanner, Estefania Freites, Carina McLeod
+   - Zach Schieffer, Ellad Kushnir, Jack Robson
+
+[2026-12-05 19:10 PKT] | Connection Sender | STOPPED — leads dir missing + LinkedIn proxy block (Day 42) | Sent: 0 | Skipped: 0 | Stopped early: yes — no leads file + linkedin.com egress-blocked
+
