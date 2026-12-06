@@ -2358,3 +2358,32 @@
 
 [2026-12-05 19:10 PKT] | Connection Sender | STOPPED — leads dir missing + LinkedIn proxy block (Day 42) | Sent: 0 | Skipped: 0 | Stopped early: yes — no leads file + linkedin.com egress-blocked
 
+
+---
+
+### 2026-12-06 22:00 PKT | Messenger Agent — Scheduled Check
+
+**Part 1 — Follow-up check:**
+- Scanned accepted-log.json: 1 entry (Brad Johnson), dm_sent=false — NOT eligible for follow-up (initial DM never sent — follow-ups only apply after initial DM is sent)
+- Follow-ups sent: 0
+
+**Part 2 — Daily accept check:**
+- LinkedIn STILL unreachable from cloud session (HTTP 000 / FAILED — linkedin.com not in egress allowlist — persistent since 2026-10-24, now 43+ days)
+- Could NOT check linkedin.com/mynetwork/connections/ for new accepts
+- Brad Johnson (accepted 2026-10-19, now **48 days ago**) — initial DM STILL pending, dm_sent=false
+- DMs sent: 0
+
+**Status:**
+- LinkedIn proxy block persistent since 2026-10-24 — 43+ consecutive days of block
+- Brad Johnson accept window is 48 days old — lead is very cold
+- Other 10 people from 2026-10-19 batch (Gytis, Benny, Camron, Claudia, Stephanie, Alex, Zachary, Ewelina, Betsy, JP) — no visibility from cloud since day one
+- Cloud automation has been unable to perform ANY LinkedIn actions since 2026-10-24
+- **This scheduled task cannot function until LinkedIn egress is unblocked**
+
+**Required action — MUSTAFA:**
+1. **Fix the block:** claude.ai → Settings → Capabilities → Network → add linkedin.com to allowed domains. This is the ONLY fix.
+2. **Brad Johnson** (Dir. Brand & Creative, Houston) — 48 days since accept, initial DM never sent
+3. Consider whether to still send DM to Brad given 48-day gap, or treat as cold/lost
+4. Also check connections for any other accepts from the 2026-10-19 batch (Gytis, Benny, Camron, Claudia, Stephanie, Alex, Zachary, Ewelina, Betsy, JP)
+
+[2026-12-06 22:00 PKT] | Messenger | Scheduled check | LinkedIn proxy block Day 43+ | 0 follow-ups sent | 0 DMs sent | Brad Johnson — 48 days since accept — task BLOCKED until egress unblocked
