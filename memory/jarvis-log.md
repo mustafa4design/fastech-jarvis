@@ -134,3 +134,5 @@
 [2026-11-30 07:00 PKT] | Manager | Weekly plan created | 5 LinkedIn posts planned (Dec 1–5): Mon Post-BF Velocity Contrarian, Tue Founder-Led Creative Story, Wed December CPM Opportunity Window, Thu Post-BF Velocity Tier List, Fri FASTECH 72hr Sprint (build-in-public) | plan/weekly-content-plan.md
 
 [2026-12-01 08:00 PKT] | Content Pipeline (Tuesday) | 2 LinkedIn posts written (Posts 4+5) + 2 design briefs + hooks updated | scripts/posts-ready/dec4-thu-tierlist-linkedin.md + scripts/posts-ready/dec5-fri-overnight-linkedin.md + design/briefs/dec4-thu-tierlist-design-brief.md + design/briefs/dec5-fri-overnight-design-brief.md | ⚠️ Posts 1-3 gap flagged — Monday pipeline run not found in log
+[2026-12-07 06:10 PKT] | Researcher | Weekly scan complete (Week of Dec 7–13) | 5 trends found (2 URGENT windows: Dec 7 + Dec 15) | research/weekly-trends.md, research/competitor-hooks.md, research/opportunity-list.md, shared-context.md updated, Slack #research notified
+

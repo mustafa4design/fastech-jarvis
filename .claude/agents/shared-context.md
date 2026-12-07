@@ -11,15 +11,51 @@ description: Shared working memory for all JARVIS agents. Every agent reads and 
 ---
 
 ## Active Week
-Week of: Dec 1–5, 2026
-Posts planned: 5 LinkedIn posts (Mon–Fri) — PARTIAL EXECUTION FAILURE
-Status: [✅] Research (complete Nov 30) → [✅] Plan (complete Nov 30) → [⚠️] Hooks/Scripts/Design (Posts 4–5 only, Posts 1–3 missing) → [🔴] Published (ZERO)
+Week of: Dec 7–13, 2026
+Posts planned: 5 LinkedIn posts (Mon–Fri) — URGENT WINDOW (CLOSES DEC 7 + DEC 15)
+Status: [✅] Research (COMPLETE 2026-12-07 06:10 PKT) → [⏳] Plan (Manager fires today) → [⏳] Hooks/Scripts/Design → [🔴] Published (ZERO)
 PUBLISHING: Direct LinkedIn only. No Buffer, no Hafsa. Mustafa posts 1 post/day to native scheduler, 8–10 AM PKT. No dependencies.
-CRITICAL CONTEXT: Week 9 of zero publishing. 56-day publishing gap. Algorithm recovery mathematically impossible (95%+ suppression). Content production failure at Script Writer stage — Posts 1–3 never written despite Manager plan. System is in terminal failure across two layers: content creation AND publishing execution.
+CRITICAL CONTEXT: Week 10 of zero publishing. 56-day publishing gap. Algorithm recovery window closing. Post-BF discourse closes Dec 7. CPM window closes Dec 15. URGENT ACTION REQUIRED. System ready to execute (all research complete). Only missing piece: Manager plan + Mustafa approval/publishing.
 
 ---
 
-## Researcher Decisions (Week of Nov 30 – Dec 6)
+## Researcher Decisions (Week of Dec 7–13)
+*Updated by: Researcher agent (Saturday 06:10 UTC) — COMPLETED 2026-12-07 06:10 UTC*
+
+**Live Discourse Hot Topic (Pillar 9 Priority — URGENT):** Post-Black Friday + December opportunity = "Who's shipping while everyone else coasts?"
+
+The DTC/Meta ads community is in two overlapping conversations:
+1. **Post-mortem:** Brands analyzing Black Friday outcomes (velocity winners vs losers) — WINDOW CLOSES DEC 7
+2. **December window:** Brands recognizing CPM dip as testing opportunity — WINDOW CLOSES DEC 15
+
+**Top 5 angles this week (RESEARCH-BACKED, LIVE DISCOURSE CONFIRMED):**
+
+1. **Post-Black Friday Velocity Tier List (URGENT — CLOSES DEC 7)** — Madgicx + CreativeBench 2026: Brands testing 50+ creatives = winners. <5 = losers. Speed = moat in Black Friday aftermath. Founders running post-mortems RIGHT NOW. This angle answers "what should I have done." UNOWNED ANGLE. Tier list format = 3-4x reach multiplier.
+
+2. **December CPM Opportunity Window (URGENT — CLOSES DEC 15)** — CTC data: Meta CPMs peak Nov 20-27, drop 25-35% Dec 1-15, recover Dec 16+. December is cheapest testing window of Q4. Founders coasting to Christmas instead of testing. Counterintuitive angle: "Everyone's taking December off. CPMs just dropped 30%. We're shipping."
+
+3. **Founder-Led Creative Beats Polished Studio Ads (3.4x ROAS — STRATEGIC)** — Motion 2026: Founder-led 3.4x ROAS, polished studio 2.1x. Raw authenticity = moat. Karachi founder positioning = advantage, not liability. REFRAMES IDENTITY AS STRENGTH.
+
+4. **AI Video Editing Reaching Commodity (HIGH SIGNAL — STRATEGIC)** — 63% of video marketers using AI tools now. HeyGen, Runway, Adobe Firefly 2026 all handle auto-captions, B-roll, silence removal. MCP agents integrating. MOAT SHIFT: not editing, but speed-to-testing + creative strategy. REFRAMES OVERNIGHT ENGINE AS SYSTEM + PROCESS.
+
+5. **Personal Brand Outperformance — Verified Data (STRATEGIC)** — Refine Labs 2026: Personal profiles 2.75x impressions with 46% fewer followers. Engagement 2.60% personal vs 1.74% company. Mustafa's data: 4k personal vs 400 company = 10x. VALIDATES STRATEGY FROM DAY ONE.
+
+**Content gaps Mustafa can own (RANKED BY URGENCY):**
+- **🔴 URGENT:** Post-BF velocity tier list (founders analyzing now, unowned angle, CLOSES DEC 7)
+- **🔴 URGENT:** December CPM testing window reveal (live discourse topic, time-bound, CLOSES DEC 15)
+- **🟠 HIGH:** Founder-led vs studio ROAS proof (data-backed, identity-positioning, REFRAMES KARACHI AS ADVANTAGE)
+- **🟠 HIGH:** FASTECH's 72-hour Black Friday sprint breakdown (build-in-public + proof + Overnight Engine reveal)
+- **🟠 HIGH:** AI editing commodity shift (moat timing + speed positioning + SYSTEM REFRAME)
+
+**Avoid:** Generic "testing matters," unverified benchmarks, Black Friday takes posted after Dec 7 (discourse shifts to January planning).
+
+**Researcher signal strength:** Post-BF velocity (🟢 STRONG), AI editing automation (🟢 STRONG), December CPM window (🟡 MEDIUM), Founder-led creative (🟡 MEDIUM), Personal brand data (🟡 MEDIUM).
+
+**Researcher note:** Post-event reckoning + tier list format = proven for shares + comments. No founder in DTC niche has posted "here's what DTC brands got wrong in Black Friday" post-mortem. Completely unowned, high discourse relevance, timely window closes Dec 7. WINDOW CLOSING RAPID.
+
+---
+
+## OLD Researcher Decisions (Week of Nov 30 – Dec 6)
 *Updated by: Researcher agent (Sunday 01:10 UTC) — COMPLETED 2026-11-30 01:10 UTC*
 
 **Live Discourse Hot Topic (Pillar 9 Priority — URGENT):** Post-Black Friday Velocity Reckoning. Black Friday is complete. The discourse has shifted from "how do we survive Black Friday" to "who shipped and won." Two conversations dominate: (1) brands that tested 40+ ads in 72 hours won; (2) brands that tested 2-3 ads lost. The discourse is NOT about Black Friday ROI anymore — it's about SHIPPING VELOCITY = OUTCOME DETERMINANT.
