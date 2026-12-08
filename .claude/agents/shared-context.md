@@ -182,7 +182,13 @@ Priority rules: ✅ Personal story (Tue), ✅ Bold Monday, ✅ Saves-optimized W
 ---
 
 ## Hook Writer Decisions
-*Updated by: Hook Writer agent — COMPLETED 2026-11-09 08:00 PKT | Friday hook updated 2026-11-16 08:00 PKT | Black Friday hook added 2026-11-23 08:00 PKT | Dec 1-5 Posts 4+5 added 2026-12-01 08:00 PKT*
+*Updated by: Hook Writer agent — COMPLETED 2026-11-09 08:00 PKT | Friday hook updated 2026-11-16 08:00 PKT | Black Friday hook added 2026-11-23 08:00 PKT | Dec 1-5 Posts 4+5 added 2026-12-01 08:00 PKT | **Dec 7-13 Posts 4+5 added 2026-12-08 08:00 PKT***
+
+**DEC 7–13 ADDITIONS (TUESDAY — Posts 4+5):**
+
+POST 4 (Thu Dec 10) — AI Editing Commodity Shift. NEW — Hook: "63% of video marketers use AI editing tools now. If you're competing on editing speed, you've already lost." Formula: Contradiction / contrarian reframe. 10 options generated, 3 filtered, 1 final. Shock stat + contrarian conclusion forces see-more. File: scripts/hooks-this-week.md
+
+POST 5 (Fri Dec 11) — December CPM Window. NEW — Hook: "Everyone's taking December off. CPMs just dropped 30%. We're shipping." Formula: Opportunity reframe / contrarian calm. 10 options generated, 3 filtered, 1 final. ⚠️ TIME-SENSITIVE: Window closes Dec 15. Must post before Dec 15. File: scripts/hooks-this-week.md
 
 **DEC 1–5 ADDITIONS (TUESDAY — Posts 4+5):**
 
@@ -221,7 +227,11 @@ Full file: scripts/hooks-this-week.md
 ---
 
 ## Script Writer Decisions
-*Updated by: Script Writer agent — COMPLETE 2026-11-09 08:00 PKT | Friday script added 2026-11-16 08:00 PKT | Black Friday script added 2026-11-23 08:00 PKT | Dec 1-5 Posts 4+5 added 2026-12-01 08:00 PKT*
+*Updated by: Script Writer agent — COMPLETE 2026-11-09 08:00 PKT | Friday script added 2026-11-16 08:00 PKT | Black Friday script added 2026-11-23 08:00 PKT | Dec 1-5 Posts 4+5 added 2026-12-01 08:00 PKT | **Dec 7-13 Posts 4+5 added 2026-12-08 08:00 PKT***
+
+DEC 7–13 addition (Tuesday — Posts 4+5):
+- Post 4 (Thu Dec 10) — AI Editing Commodity Shift. NEW — Hook: "63% of video marketers use AI editing tools now. If you're competing on editing speed, you've already lost." Scene: 3 years ago fast editing was rare, now HeyGen/Runway/Adobe all do it. Realization: edit is table stakes, brands winning on volume (50 ads vs 5). Reframe: Overnight Engine built for creative throughput not just speed, 11 PM brief → 5 AM delivery. Question: "Is your production partner built for the edit — or built for the volume?" ~175 words. File: scripts/posts-ready/dec10-thu-commodity-linkedin.md
+- Post 5 (Fri Dec 11) — December CPM Window. NEW — Hook: "Everyone's taking December off. CPMs just dropped 30%. We're shipping." Scene: Q4 CPM arc (peak Nov 20-27 → drop Dec 1-15 → recovery Dec 16+). Realization: cheap reach = cheap data = January advantage. Reframe: brands that test December start January with proven creative. Question: "What's your plan for the next 7 days?" ~150 words. ⚠️ TIME-SENSITIVE — window closes Dec 15. File: scripts/posts-ready/dec11-fri-december-cpm-linkedin.md
 
 DEC 1–5 addition (Tuesday — Posts 4+5):
 - Post 4 (Thu Dec 4) — Post-BF Velocity Tier List. NEW — Hook: "S-tier: 50+ new ads/month. A-tier: 20-30. B-tier: 10-15. C-tier: under 5. Which one is your brand?" Tier list self-location format. Scene: S-tier brands course-correcting mid-BF campaign, C-tier watching single campaign die. Realization: gap is creative volume not quality. Reframe: Overnight Engine = 40+ tests/month vs standard 6. Question: does your creative partner have capacity to move you up a tier? ~175 words. File: scripts/posts-ready/dec4-thu-tierlist-linkedin.md
@@ -243,7 +253,11 @@ Voice checklist: ✅ Short sentences · ✅ No banned words · ✅ Young founder
 ---
 
 ## Designer Decisions
-*Updated by: Designer agent — COMPLETE 2026-11-09 08:30 PKT | Friday brief added 2026-11-16 08:00 PKT | Black Friday brief added 2026-11-23 08:00 PKT | Dec 1-5 Posts 4+5 added 2026-12-01 08:00 PKT*
+*Updated by: Designer agent — COMPLETE 2026-11-09 08:30 PKT | Friday brief added 2026-11-16 08:00 PKT | Black Friday brief added 2026-11-23 08:00 PKT | Dec 1-5 Posts 4+5 added 2026-12-01 08:00 PKT | **Dec 7-13 Posts 4+5 added 2026-12-08 08:00 PKT***
+
+DEC 7–13 addition (Tuesday — Posts 4+5):
+- Post 4 (Thu Dec 10) — AI Editing Commodity Shift. NEW — Cover: "THE EDIT IS TABLE STAKES." (period intentional). Subtitle: "63% of brands use AI editing now. The moat shifted." Pure typography, no photography. Cyan glow on main text. Calm provocation vibe. GPT prompt included. File: design/briefs/dec10-thu-commodity-design-brief.md
+- Post 5 (Fri Dec 11) — December CPM Window. NEW — Cover: "30% CHEAPER." (period intentional). Subtitle: "The December CPM window · closes Dec 15". Operator knowing energy — not panic, not noise. Deadline in subtitle creates urgency quietly. GPT prompt included. File: design/briefs/dec11-fri-december-cpm-design-brief.md
 
 DEC 1–5 addition (Tuesday — Posts 4+5):
 - Post 4 (Thu Dec 4) — Post-BF Velocity Tier List. NEW — Cover: "WHICH TIER IS YOUR BRAND?" Subtitle: "S · A · B · C · post-Black Friday". Stacked tier rows, cyan glow brightest on S-tier fading to C. Pure typography, no photography. GPT prompt included. File: design/briefs/dec4-thu-tierlist-design-brief.md

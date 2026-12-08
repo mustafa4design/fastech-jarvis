@@ -391,3 +391,95 @@ No formula repeated. Zero banned words. No AI tells. Post 5 awaiting Mustafa cli
 ---
 
 *Updated: 2026-12-01 08:00 PKT | Hook Writer agent | 2 topics (Posts 4+5), 20 options, 6 survivors, 2 final picks*
+
+
+---
+
+# HOOKS THIS WEEK — Dec 7–13, 2026 (TUESDAY — POSTS 4 + 5)
+
+**Generated:** 2026-12-08 08:00 PKT by Hook Writer agent
+**Platform:** LinkedIn ONLY
+**Posts written today:** 4 (Thu Dec 10) + 5 (Fri Dec 11)
+**Formula rotation:** Contradiction / contrarian reframe (Post 4) → Opportunity reframe / contrarian calm (Post 5)
+
+---
+
+## POST 4 (THU DEC 10) — AI EDITING COMMODITY SHIFT / OVERNIGHT ENGINE
+
+**TOPIC:** AI turned editing into a commodity. The moat is now volume + speed, not craft.
+**PLATFORM:** LinkedIn
+**CONTENT PILLAR:** #2 (AI workflow) + #1 (Overnight Engine)
+**HOOK FORMULA:** Contradiction / contrarian reframe — shock stat + strong claim
+
+---
+
+HOOK OPTION 01: "63% of video marketers use AI editing tools now. If you're competing on editing speed, you've already lost."
+HOOK OPTION 02: "AI editing is a commodity now. Here's what actually separates you."
+HOOK OPTION 03: "The tools that used to take weeks now take minutes. So what are you selling?"
+HOOK OPTION 04: "In 2024, fast editing was the edge. In 2026, everyone has fast editing. So what actually separates the winners?"
+HOOK OPTION 05: "Every agency now promises fast edits. The ones growing promise something different."
+HOOK OPTION 06: "AI turned video editing into a utility. Here's what replaced it as the actual moat."
+HOOK OPTION 07: "The moat shifted. 63% of brands use AI editing now. Speed without volume is nothing."
+HOOK OPTION 08: "Everyone's using the same AI tools. Same speed. Same quality. Here's what that means."
+HOOK OPTION 09: "Three years ago, speed was the competitive advantage in ad production. AI closed that gap. Here's what opened."
+HOOK OPTION 10: "HeyGen. Runway. Adobe Firefly. They all edit now. So why do most DTC brands still lose on creative?"
+
+---
+
+**TOP 3:**
+Hook #01: "63% of video marketers use AI editing tools now. If you're competing on editing speed, you've already lost." — shock stat + strong contrarian conclusion before the click
+Hook #06: "AI turned video editing into a utility. Here's what replaced it as the actual moat." — clean reframe, creates curiosity gap
+Hook #09: "Three years ago, speed was the competitive advantage in ad production. AI closed that gap. Here's what opened." — time contrast, full narrative arc, creates forward pull
+
+**FINAL PICK:** Hook #01
+**REASON:** Opens with verified stat (63%) + contrarian conclusion in the same line. Forces "see more" because reader needs to know what DOES work. No "I" at start. Strong signal for saves.
+
+---
+
+## POST 5 (FRI DEC 11) — DECEMBER CPM WINDOW
+
+**TOPIC:** Meta CPMs dropped 30%. December is cheapest testing window. Most brands coasting.
+**PLATFORM:** LinkedIn
+**CONTENT PILLAR:** #9 (Meta/DTC commentary) + #5 (Contrarian takes)
+**HOOK FORMULA:** Opportunity reframe / contrarian calm
+
+---
+
+HOOK OPTION 01: "Everyone's taking December off. CPMs just dropped 30%. We're shipping."
+HOOK OPTION 02: "Meta CPMs peaked last week. They just dropped 30%. Most brands don't know this."
+HOOK OPTION 03: "December is the cheapest Meta testing window of Q4. Brands that know this are loading up. Brands that don't are coasting."
+HOOK OPTION 04: "While most brands coast to Christmas, CPMs are dropping. Here's what smart founders are doing right now."
+HOOK OPTION 05: "December feels like a slow month. For Meta ad testing, it's the opposite."
+HOOK OPTION 06: "30% cheaper reach for the next 7 days. After that, prices recover. Most brands will miss this."
+HOOK OPTION 07: "Post-BF CPMs dropped 30%. This is the testing window. It closes Dec 15."
+HOOK OPTION 08: "The quiet month is a myth. December CPMs just hit Q4 low. The window is open."
+HOOK OPTION 09: "Everyone took their foot off the pedal in December. So did their competitors. CPMs dropped. The smart move is obvious."
+HOOK OPTION 10: "Meta CPMs peak during Black Friday. They drop 25-35% Dec 1-15. Most brands are coasting. We're not."
+
+---
+
+**TOP 3:**
+Hook #01: "Everyone's taking December off. CPMs just dropped 30%. We're shipping." — shortest, sharpest contrast, strong operator positioning
+Hook #06: "30% cheaper reach for the next 7 days. After that, prices recover. Most brands will miss this." — urgency + specificity + implied threat
+Hook #07: "Post-BF CPMs dropped 30%. This is the testing window. It closes Dec 15." — data + deadline = maximum urgency, saves-optimized
+
+**FINAL PICK:** Hook #01
+**REASON:** Most compact in the set. "Everyone's taking December off" vs "We're shipping" = perfect operator contrast. "CPMs just dropped 30%" is the data proof sandwiched between. No "I" at start. High saves signal — teaches while positioning.
+
+---
+
+## HOOK FORMULA ROTATION — DEC 7–13
+
+| Day | Formula Used | Final Hook |
+|-----|-------------|------------|
+| Mon | (written by Monday pipeline) | — |
+| Tue | (written by Monday pipeline) | — |
+| Wed | (written by Monday pipeline) | — |
+| Thu | Contradiction / contrarian reframe | "63% of video marketers use AI editing tools now. If you're competing on editing speed, you've already lost." |
+| Fri | Opportunity reframe / contrarian calm | "Everyone's taking December off. CPMs just dropped 30%. We're shipping." |
+
+No formula repeated within Thursday–Friday slot. Zero banned words. No AI tells.
+
+---
+
+*Updated: 2026-12-08 08:00 PKT | Hook Writer agent | 2 topics (Posts 4+5), 20 options, 6 survivors, 2 final picks*
