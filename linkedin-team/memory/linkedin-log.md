@@ -2497,3 +2497,4 @@
 - Jack Robson — linkedin.com/in/jack-robson-4a62321b4
 
 [2026-12-08 19:10 PKT] | Connection Sender | STOPPED — leads dir missing + LinkedIn proxy block (Day 45) | Sent: 0 | Skipped: 0 | Stopped early: yes — no leads file + linkedin.com egress-blocked
+[2026-12-09 22:00 PKT] | Messenger | STOPPED — no LinkedIn browser access in cloud run + leads dir missing | DMs sent: none | Pending: Brad Johnson (accepted 2026-10-19, dm_sent false, unverified) | Part 1: 0 entries eligible for follow-up
