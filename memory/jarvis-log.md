@@ -140,3 +140,5 @@
 [2026-12-01 08:00 PKT] | Content Pipeline (Tuesday) | 2 LinkedIn posts written (Posts 4+5) + 2 design briefs + hooks updated | scripts/posts-ready/dec4-thu-tierlist-linkedin.md + scripts/posts-ready/dec5-fri-overnight-linkedin.md + design/briefs/dec4-thu-tierlist-design-brief.md + design/briefs/dec5-fri-overnight-design-brief.md | ⚠️ Posts 1-3 gap flagged — Monday pipeline run not found in log
 [2026-12-07 06:10 PKT] | Researcher | Weekly scan complete (Week of Dec 7–13) | 5 trends found (2 URGENT windows: Dec 7 + Dec 15) | research/weekly-trends.md, research/competitor-hooks.md, research/opportunity-list.md, shared-context.md updated, Slack #research notified
 
+
+[2026-12-10 18:31 PKT] | Messenger | Accept monitor + follow-up run blocked (no LinkedIn access) | 0 DMs sent | linkedin-team/memory/linkedin-log.md
