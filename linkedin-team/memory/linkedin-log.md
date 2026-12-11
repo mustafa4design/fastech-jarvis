@@ -2505,3 +2505,5 @@
 [2026-12-10 19:10 PKT] | Connection Sender | RUN COMPLETE | Sent: 0 | Skipped: 0 | Stopped early: yes — linkedin-team/leads/ missing, linkedin.com blocked (CONNECT 403, retested), no browser in this cloud run; login not checked
 
 [2026-12-11 18:31 PKT] | Messenger | STOPPED — linkedin.com blocked (CONNECT 403, tested once), no browser in this cloud run | 0 follow-ups due (no entry has dm_sent true) | 0 DMs sent | New accepts: not checked | Pending: Brad Johnson (accepted 2026-10-19, dm_sent false) | Fix: turn on 'Require this computer' for the task, or pause it
+
+[2026-12-11 19:10 PKT] | Connection Sender | No new leads to send today | Skipped
