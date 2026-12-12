@@ -92,3 +92,13 @@
 ---
 
 *Research complete 2026-12-07 06:10 PKT*
+
+---
+
+## ANALYST RECOMMENDATION — Dec 12, 20:00 PKT
+
+🔴 **URGENT — CPM WINDOW EXPIRES DEC 15**
+
+Opportunity #2 (December CPM Window) research angle expires Dec 15. Post 5 (Dec 11 hook) has been ready in Slack since Dec 9 but not published to LinkedIn. If posts not live by Dec 13, this angle becomes stale. Post-BF discourse also closing (deadline passed Dec 7).
+
+**Next cycle recommendation:** If posts 4-5 publish by Dec 13, Analyst will measure performance and feed winning hook format + pillar back to Researcher for Dec 14-20 cycle. If posts do not publish by Dec 13, recovery window closed permanently. CPM window (Pillar 9 priority) is lost.

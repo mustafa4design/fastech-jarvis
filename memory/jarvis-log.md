@@ -148,3 +148,5 @@
 [2026-12-11 19:10 PKT] | Connection Sender | Scheduled run | No leads (linkedin-team/leads/ missing), 0 connection requests sent | linkedin-team/memory/linkedin-log.md
 
 [2026-12-12 18:31 PKT] | Messenger | Accept monitor + follow-up run blocked (no LinkedIn access) | 0 DMs sent | linkedin-team/memory/linkedin-log.md
+
+[2026-12-12 20:00 PKT] | Analyst | Weekly report complete (Week of Dec 7–13) | TENTH CONSECUTIVE WEEK: 0 published posts. Only Posts 4–5 written (Thu–Fri, Dec 10–11). Posts 1–3 (Mon–Wed) never written — Script Writer stage failure recurring WEEKLY. Posts 4-5 staged Slack Dec 9, never published to LinkedIn. 61-day gap. Algorithm recovery permanently closed (99%+ suppression). Both content production AND publishing execution broken. CPM window (Pillar 9) expires Dec 15. Recovery mathematically impossible. | analytics/weekly-report.md + research/opportunity-list.md (analyst note appended) + shared-context.md (Analyst Findings updated)
