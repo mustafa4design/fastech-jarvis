@@ -1,3 +1,92 @@
+# HOOKS THIS WEEK — Dec 14–18, 2026 (CURRENT WEEK)
+
+**Generated:** 2026-12-14 08:00 PKT by Hook Writer agent (Content Pipeline — Monday run)
+**Platform:** LinkedIn ONLY (3 posts today Mon, 2 posts Tuesday)
+**Formula rotation:** Counterintuitive reframe (Mon) → Story contrast + proof (Tue) → Reframe saves (Wed)
+
+---
+
+## POST 1 (MON Dec 14) — DECEMBER CPM WINDOW / THE ENGINE NEVER COASTS
+
+**Topic:** December CPM drop — smart brands test, everyone else coasts
+**Pillar:** #9 (Meta/DTC commentary) + #1 (Overnight Engine)
+**Research source:** CTC data — CPMs drop 25-35% Dec 1-15
+
+HOOK 01: Everyone's taking December off. CPMs just dropped 30%. We're shipping.
+HOOK 02: December is the worst month to coast. Best month to test. Here's why.
+HOOK 03: Meta CPMs peak in November. Drop 30% in December. Most brands don't know this.
+HOOK 04: Your competitors are on holiday mode right now. We just doubled production.
+HOOK 05: Cheap reach + no competition + empty creative pipeline = December. This is the window.
+HOOK 06: The brands that win January start their testing in December. Here's the data.
+HOOK 07: While other agencies close for Christmas, The Overnight Engine runs.
+HOOK 08: CPMs dropped 30% this week. The window to use it closes soon. Here's the play.
+HOOK 09: You can't buy December reach this cheaply again until next year.
+HOOK 10: The testing window everyone ignores just opened.
+
+**TOP 3:**
+#1 — Proven contrarian reframe. Delivers thesis before click.
+#7 — Overnight Engine reveal. Identity post for FASTECH.
+#8 — Urgency + data. Time-bound signal.
+
+**FINAL PICK:** Hook #1 — "Everyone's taking December off. CPMs just dropped 30%. We're shipping."
+**Reason:** Proven format. No "I" at start. Full thesis before the click. Contrarian energy. Overnight Engine implied.
+
+---
+
+## POST 2 (TUE Dec 15) — FOUNDER-LED CREATIVE 3.4X ROAS
+
+**Topic:** Why founder-led beats polished studio — the data + Karachi story
+**Pillar:** #10 (Founder story) + #6 (Results/proof)
+**Research source:** Motion 2026 — 1,000+ DTC accounts
+
+HOOK 01: 3.4x ROAS vs 2.1x ROAS. Same platform. Same budget. Different face in the ad.
+HOOK 02: Polished studio ads hit 2.1x ROAS. Founder-led ads hit 3.4x. Here's why I stopped hiding that I'm 20 and from Karachi.
+HOOK 03: For the first year, I told clients we were a US-based agency. Last month, our Karachi timezone became the product.
+HOOK 04: The most credible face in a DTC ad isn't a model or actor. It's the founder.
+HOOK 05: Motion 2026 data: founder-led creative = 3.4x ROAS. Polished studio = 2.1x. 60% gap.
+HOOK 06: Being a 20-year-old founder from Karachi running US ad accounts sounds like a liability. It turned out to be the pitch.
+HOOK 07: The brands spending the most on creative production are getting outperformed by iPhone videos.
+HOOK 08: Raw authenticity > production value. I spent a year ignoring this data.
+HOOK 09: Every DTC founder is sitting on the highest-performing creative asset they haven't used yet — themselves.
+HOOK 10: The highest-ROAS ads my clients have ever seen came from founders who filmed themselves in a car.
+
+**TOP 3:**
+#1 — Pure data shock. No "I" at start. Cognitive dissonance before click.
+#6 — Karachi vulnerability story. Highest engagement format.
+#9 — Insight reframe. Saves-optimized.
+
+**FINAL PICK:** Hook #1 — "3.4x ROAS vs 2.1x ROAS. Same platform. Same budget. Different face in the ad."
+**Reason:** Pure data. No "I" at start. Delivers cognitive dissonance. Highest save + comment signal.
+
+---
+
+## POST 3 (WED Dec 16) — CREATIVE SUPPLY PROBLEM / VELOCITY MATH
+
+**Topic:** ROAS problem = creative supply problem — the 65% gap
+**Pillar:** #9 (Meta/DTC commentary) + #6 (Results/proof)
+**Research source:** Madgicx 2026 — 2,000+ DTC accounts
+
+HOOK 01: Testing 20 creatives/month vs 5 creatives/month. The first group had 65% higher ROAS.
+HOOK 02: 65% higher ROAS — not from better targeting, not from bigger budgets. From testing more creatives.
+HOOK 03: The gap between winning and losing DTC brands in 2026 isn't budget. It's creative velocity.
+HOOK 04: Every DTC brand I've talked to this month is asking about ROAS. Almost none are asking about their creative testing volume.
+HOOK 05: 5 creatives/month is a hobby. 20+ creatives/month is a business. The data agrees.
+HOOK 06: The DTC brands that won Black Friday tested more creatives in October than most brands test all year.
+HOOK 07: Madgicx data: brands testing 20+ creatives/month = 65% higher ROAS. This is the simplest math in advertising.
+HOOK 08: You can't find a winner if you don't test. The brands with the highest ROAS just test more.
+HOOK 09: Your ROAS problem is probably a creative supply problem. Here's the math.
+HOOK 10: Most DTC brands are testing 3-5 creatives/month. The top performers test 20-50. 65% ROAS gap.
+
+**TOP 3:**
+#9 — Reframe hook. Saves-optimized. "Here's the math" creates obligation to read.
+#3 — Clean contrast. Broad appeal.
+#10 — Data contrast. Specific numbers drive credibility.
+
+**FINAL PICK:** Hook #9 — "Your ROAS problem is probably a creative supply problem. Here's the math."
+**Reason:** Reframe hook = highest save rate. Diagnoses the reader's problem before the click. Wednesday = saves-optimized target.
+
+---
+
 # HOOKS THIS WEEK — Nov 9–15, 2026
 
 **Generated:** 2026-11-09 08:00 PKT by Hook Writer agent

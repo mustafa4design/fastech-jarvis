@@ -11,6 +11,13 @@ description: Shared working memory for all JARVIS agents. Every agent reads and 
 ---
 
 ## Active Week
+Week of: Dec 14–18, 2026
+Posts planned: 5 LinkedIn posts (Mon–Fri)
+Status: [✅] Research (carry-over from Dec 7-13) → [✅] Posts 1-3 written (2026-12-14 08:00 PKT) → [✅] Carry-overs Posts 4-5 ready → [🔴] Published (ZERO — 11 consecutive weeks)
+PUBLISHING: Direct LinkedIn only. No Buffer, no Hafsa. Mustafa posts 1 post/day, 8–10 AM PKT.
+⚠️ URGENT: dec11-fri-december-cpm-linkedin.md CPM window post expires Dec 15. Mustafa must post this TODAY (Dec 14) or tomorrow at latest.
+
+--- PREVIOUS WEEK ---
 Week of: Dec 7–13, 2026
 Posts planned: 5 LinkedIn posts (Mon–Fri) — URGENT WINDOW (CLOSES DEC 7 + DEC 15)
 Status: [✅] Research (COMPLETE 2026-12-07 06:10 PKT) → [⏳] Plan (Manager fires today) → [⏳] Hooks/Scripts/Design → [🔴] Published (ZERO)
@@ -182,7 +189,15 @@ Priority rules: ✅ Personal story (Tue), ✅ Bold Monday, ✅ Saves-optimized W
 ---
 
 ## Hook Writer Decisions
-*Updated by: Hook Writer agent — COMPLETED 2026-11-09 08:00 PKT | Friday hook updated 2026-11-16 08:00 PKT | Black Friday hook added 2026-11-23 08:00 PKT | Dec 1-5 Posts 4+5 added 2026-12-01 08:00 PKT | **Dec 7-13 Posts 4+5 added 2026-12-08 08:00 PKT***
+*Updated by: Hook Writer agent — COMPLETED 2026-11-09 08:00 PKT | Friday hook updated 2026-11-16 08:00 PKT | Black Friday hook added 2026-11-23 08:00 PKT | Dec 1-5 Posts 4+5 added 2026-12-01 08:00 PKT | Dec 7-13 Posts 4+5 added 2026-12-08 08:00 PKT | **Dec 14-18 Posts 1-3 added 2026-12-14 08:00 PKT***
+
+**DEC 14–18 ADDITIONS (MONDAY — Posts 1, 2, 3):**
+
+POST 1 (Mon Dec 14) — December CPM Window. NEW — Hook: "Everyone's taking December off. CPMs just dropped 30%. We're shipping." Formula: Counterintuitive reframe. 10 options generated, 3 filtered, 1 final. File: scripts/hooks-this-week.md
+
+POST 2 (Tue Dec 15) — Founder-Led Creative 3.4x ROAS. NEW — Hook: "3.4x ROAS vs 2.1x ROAS. Same platform. Same budget. Different face in the ad." Formula: Story contrast + proof. 10 options generated, 3 filtered, 1 final. File: scripts/hooks-this-week.md
+
+POST 3 (Wed Dec 16) — Creative Supply Problem. NEW — Hook: "Your ROAS problem is probably a creative supply problem. Here's the math." Formula: Reframe (saves-optimized). 10 options generated, 3 filtered, 1 final. File: scripts/hooks-this-week.md
 
 **DEC 7–13 ADDITIONS (TUESDAY — Posts 4+5):**
 
@@ -227,7 +242,12 @@ Full file: scripts/hooks-this-week.md
 ---
 
 ## Script Writer Decisions
-*Updated by: Script Writer agent — COMPLETE 2026-11-09 08:00 PKT | Friday script added 2026-11-16 08:00 PKT | Black Friday script added 2026-11-23 08:00 PKT | Dec 1-5 Posts 4+5 added 2026-12-01 08:00 PKT | **Dec 7-13 Posts 4+5 added 2026-12-08 08:00 PKT***
+*Updated by: Script Writer agent — COMPLETE 2026-11-09 08:00 PKT | Friday script added 2026-11-16 08:00 PKT | Black Friday script added 2026-11-23 08:00 PKT | Dec 1-5 Posts 4+5 added 2026-12-01 08:00 PKT | Dec 7-13 Posts 4+5 added 2026-12-08 08:00 PKT | **Dec 14-18 Posts 1-3 added 2026-12-14 08:00 PKT***
+
+DEC 14–18 addition (Monday — Posts 1, 2, 3):
+- Post 1 (Mon Dec 14) — December CPM Window. NEW — Hook: "Everyone's taking December off. CPMs just dropped 30%. We're shipping." Scene: November CPM spike vs December 25-35% drop. Realization: December is cheapest testing window of Q4. Reframe: Overnight Engine runs year-round, 11 PM brief → 5 AM delivery. Question: "What are you testing this week?" ~135 words. File: scripts/posts-ready/dec14-mon-cpm-engine-linkedin.md
+- Post 2 (Tue Dec 15) — Founder-Led Creative 3.4x ROAS. NEW — Hook: "3.4x ROAS vs 2.1x ROAS. Same platform. Same budget. Different face in the ad." Data: Motion 2026, 1,000+ DTC accounts. Scene: FASTECH tried to hide Karachi origin, matched London/NY aesthetic. Realization: clients filming themselves drove CPAs down, ROAS up. Reframe: stop hiding what makes your brand human. Question: most raw creative you've run? ~175 words. ⚠️ No client names. Mustafa confirm before publishing. File: scripts/posts-ready/dec15-tue-founder-roas-linkedin.md
+- Post 3 (Wed Dec 16) — Creative Supply Problem. NEW — Hook: "Your ROAS problem is probably a creative supply problem. Here's the math." Data: Madgicx 2026, 2,000+ accounts, 65% ROAS gap. Scene: 5 vs 20+ creatives/month baseline vs 65% gap. Reframe: creative fatigue = overexposure, not bad ads. Overnight Engine = 11 PM brief → 5 AM delivery for volume. Question: current creative testing volume? ~155 words. File: scripts/posts-ready/dec16-wed-creative-supply-linkedin.md
 
 DEC 7–13 addition (Tuesday — Posts 4+5):
 - Post 4 (Thu Dec 10) — AI Editing Commodity Shift. NEW — Hook: "63% of video marketers use AI editing tools now. If you're competing on editing speed, you've already lost." Scene: 3 years ago fast editing was rare, now HeyGen/Runway/Adobe all do it. Realization: edit is table stakes, brands winning on volume (50 ads vs 5). Reframe: Overnight Engine built for creative throughput not just speed, 11 PM brief → 5 AM delivery. Question: "Is your production partner built for the edit — or built for the volume?" ~175 words. File: scripts/posts-ready/dec10-thu-commodity-linkedin.md
@@ -253,7 +273,12 @@ Voice checklist: ✅ Short sentences · ✅ No banned words · ✅ Young founder
 ---
 
 ## Designer Decisions
-*Updated by: Designer agent — COMPLETE 2026-11-09 08:30 PKT | Friday brief added 2026-11-16 08:00 PKT | Black Friday brief added 2026-11-23 08:00 PKT | Dec 1-5 Posts 4+5 added 2026-12-01 08:00 PKT | **Dec 7-13 Posts 4+5 added 2026-12-08 08:00 PKT***
+*Updated by: Designer agent — COMPLETE 2026-11-09 08:30 PKT | Friday brief added 2026-11-16 08:00 PKT | Black Friday brief added 2026-11-23 08:00 PKT | Dec 1-5 Posts 4+5 added 2026-12-01 08:00 PKT | Dec 7-13 Posts 4+5 added 2026-12-08 08:00 PKT | **Dec 14-18 Posts 1-3 added 2026-12-14 08:00 PKT***
+
+DEC 14–18 addition (Monday — Posts 1, 2, 3):
+- Post 1 (Mon Dec 14) — December CPM Window. NEW — Cover: "SHIP IN DECEMBER." Subtitle: "The window everyone ignores · closes Dec 15". Calm operator energy, cyan glow on headline. GPT prompt included. File: design/briefs/dec14-mon-cpm-engine-design-brief.md
+- Post 2 (Tue Dec 15) — Founder-Led Creative 3.4x ROAS. NEW — Cover: "3.4X VS 2.1X." Subtitle: "Founder-led creative · polished studio". Cyan glow on 3.4X specifically (visual hierarchy = winner glows). GPT prompt included. File: design/briefs/dec15-tue-founder-roas-design-brief.md
+- Post 3 (Wed Dec 16) — Creative Supply Problem. NEW — Cover: "CREATIVE SUPPLY PROBLEM." Subtitle: "65% ROAS gap · here's the math". Small +65% label in cyan as secondary element. Clinical data energy. GPT prompt included. File: design/briefs/dec16-wed-creative-supply-design-brief.md
 
 DEC 7–13 addition (Tuesday — Posts 4+5):
 - Post 4 (Thu Dec 10) — AI Editing Commodity Shift. NEW — Cover: "THE EDIT IS TABLE STAKES." (period intentional). Subtitle: "63% of brands use AI editing now. The moat shifted." Pure typography, no photography. Cyan glow on main text. Calm provocation vibe. GPT prompt included. File: design/briefs/dec10-thu-commodity-design-brief.md
@@ -330,6 +355,7 @@ Once Manager completes plan:
 ---
 
 ## Historical Log (Recent)
+[2026-12-14 08:00 PKT] Content pipeline (Monday). Posts 1-3 written for Dec 14-18 week. Hooks (3x10), scripts, design briefs complete. Files: dec14-mon-cpm-engine-linkedin.md + dec15-tue-founder-roas-linkedin.md + dec16-wed-creative-supply-linkedin.md + 3 design briefs. Carry-overs for Thu-Fri: dec10/dec11 from Dec 7-13 (never published). ⚠️ URGENT: dec11 CPM post expires Dec 15.
 [2026-12-01 08:00 PKT] Content pipeline (Tuesday). Posts 4+5 written for Dec 1-5 week. Hooks, scripts, design briefs complete. Files: dec4-thu-tierlist-linkedin.md + dec5-fri-overnight-linkedin.md + 2 design briefs. ⚠️ No log entry for Monday Nov 30 run — posts 1-3 may be missing. Mustafa must confirm before Wednesday publisher run.
 [2026-11-10 08:00 PKT] Tuesday pipeline check-in. Posts 4+5 confirmed ready (written Monday ahead of schedule). All 5 scripts + 5 briefs complete. Slack status posted to #jarvis-hq, #scripts, #design.
 [2026-11-09 06:40 PKT] Researcher scan complete. 5 viral trends, 8+ hooks, 3+ opportunities identified. Shared-context updated. Pending Manager plan.

@@ -6,6 +6,8 @@
 
 ## LOG ENTRIES
 
+[2026-12-14 08:00 PKT] | Content Pipeline (Monday) | 3 LinkedIn posts written (Posts 1-3, week Dec 14–18) + 3 design briefs + hooks appended | scripts/posts-ready/dec14-mon-cpm-engine-linkedin.md + dec15-tue-founder-roas-linkedin.md + dec16-wed-creative-supply-linkedin.md + design/briefs/dec14-mon-cpm-engine-design-brief.md + dec15-tue-founder-roas-design-brief.md + dec16-wed-creative-supply-design-brief.md + scripts/hooks-this-week.md + shared-context.md | Slack: #jarvis-hq + #scripts + #design notified. ⚠️ URGENT: dec11-fri-december-cpm-linkedin.md CPM window expires Dec 15 — Mustafa must post TODAY.
+
 [2026-12-08 08:00 PKT] | Content Pipeline (Tuesday) | 2 LinkedIn posts written (Posts 4+5, week Dec 7–13) + 2 design briefs + hooks appended | scripts/posts-ready/dec10-thu-commodity-linkedin.md + dec11-fri-december-cpm-linkedin.md + design/briefs/dec10-thu-commodity-design-brief.md + dec11-fri-december-cpm-design-brief.md + scripts/hooks-this-week.md + shared-context.md | Slack: #jarvis-hq + #scripts + #design notified. ⚠️ Post 5 (Dec 11) is time-sensitive — window closes Dec 15.
 
 [2026-12-05 20:00 PKT] | Analyst | Weekly report complete (Week of Dec 1–5) | NINTH CONSECUTIVE WEEK: 0 published posts. Only Posts 4–5 written (Thu–Fri). Posts 1–3 (Mon–Wed) never written — content creation failure at Script Writer stage. 56-day publishing gap. Algorithm recovery permanently closed (95%+ suppression). Terminal failure across two layers: content production + publishing execution. File: analytics/weekly-report.md | shared-context.md updated
