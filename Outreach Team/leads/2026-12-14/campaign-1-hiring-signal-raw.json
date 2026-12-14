@@ -1,0 +1,9 @@
+{
+  "campaign_id": "campaign-1-hiring-signal",
+  "date": "2026-12-14",
+  "status": "blocked",
+  "error": "Apify API returned 401 Unauthorized (\"User was not found or authentication token is not valid\") on APIFY_USERS_ME_LIMITS_GET, even though the Composio apify connection shows status=active. Retried once, same result. Budget guard could not be verified, so no scraping calls were made per the hard rule to check limits before every C1 call.",
+  "leads": [],
+  "apify_spend_usd": 0.00,
+  "apify_budget_cap_usd": 1.00
+}
