@@ -2519,3 +2519,4 @@
 
 [2026-12-14 18:31 PKT] | Messenger | STOPPED — linkedin.com blocked (CONNECT 403), no browser in this cloud run | 0 follow-ups due (no entry has dm_sent true) | 0 DMs sent | New accepts: not checked | Pending: Brad Johnson (accepted 2026-10-19, dm_sent false) | Fix: turn on "Require this computer" for the task, or pause it. Alternative found, not connected: Needle (via Composio) lists connections + sends DMs
 [2026-12-14 19:10 PKT] | Connection Sender | RUN COMPLETE | Sent: 0 | Skipped: 0 | Stopped early: yes — no linkedin-team/leads/ folder in the repo; no browser tools in this cloud run, LinkedIn not opened and login not checked
+[2026-12-15 22:00 PKT] | Messenger | STOPPED — no browser tools in this cloud run, LinkedIn not opened | 0 follow-ups due (no entry has dm_sent true) | 0 DMs sent | New accepts: not checked | Pending: Brad Johnson (accepted 2026-10-19, dm_sent false) | Fix: turn on "Require this computer" for the task, or pause it
