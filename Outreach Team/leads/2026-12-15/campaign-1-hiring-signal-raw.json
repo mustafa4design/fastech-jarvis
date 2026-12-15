@@ -1,0 +1,8 @@
+{
+  "date": "2026-12-15",
+  "campaign": "campaign-1-hiring-signal",
+  "status": "blocked",
+  "error": "APIFY_USERS_ME_LIMITS_GET and APIFY_USERS_ME_GET both returned HTTP 401 { \"error\": { \"type\": \"user-or-token-not-found\", \"message\": \"User was not found or authentication token is not valid\" } } directly from api.apify.com. Composio toolkit connection status for apify reports has_active_connection=true / status=ACTIVE, confirming (again) the fault is the stored Apify API token itself, not the Composio-Apify link. Checked before any C1 call per the mandatory budget-guard rule in worker-agent.md. Since every Apify actor used by C1 (APIFY_SEARCH_LINKEDIN_JOBS, APIFY_SCRAPE_INDEED_JOBS), C2 (APIFY_SEARCH_INSTAGRAM, curious_coder/linkedin-profile-scraper) and C3 (apify/tweet-scraper, harvestapi/linkedin-post-search) depends on this same credential, zero Apify actor calls were made for any campaign today.",
+  "leads": [],
+  "apify_spend_usd": 0.0
+}
