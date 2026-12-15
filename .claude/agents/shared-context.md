@@ -13,7 +13,8 @@ description: Shared working memory for all JARVIS agents. Every agent reads and 
 ## Active Week
 Week of: Dec 14–18, 2026
 Posts planned: 5 LinkedIn posts (Mon–Fri)
-Status: [✅] Research (carry-over from Dec 7-13) → [✅] Posts 1-3 written (2026-12-14 08:00 PKT) → [✅] Carry-overs Posts 4-5 ready → [🔴] Published (ZERO — 11 consecutive weeks)
+Status: [✅] Research (carry-over from Dec 7-13) → [✅] Posts 1-3 written (2026-12-14 08:00 PKT) → [✅] Post 4 carry-over ready → [✅] Post 5 NEW written (2026-12-15 08:00 PKT) → [🔴] Published (ZERO — 11 consecutive weeks)
+⚠️ Post 5 replacement: dec11-fri-december-cpm-linkedin.md EXPIRED (window closed Dec 15) + hook duplication with Post 1. Replaced with dec18-fri-overnight-engine-linkedin.md (Overnight Engine origin story, Pillar #1+#8, evergreen).
 PUBLISHING: Direct LinkedIn only. No Buffer, no Hafsa. Mustafa posts 1 post/day, 8–10 AM PKT.
 ⚠️ URGENT: dec11-fri-december-cpm-linkedin.md CPM window post expires Dec 15. Mustafa must post this TODAY (Dec 14) or tomorrow at latest.
 
@@ -189,7 +190,11 @@ Priority rules: ✅ Personal story (Tue), ✅ Bold Monday, ✅ Saves-optimized W
 ---
 
 ## Hook Writer Decisions
-*Updated by: Hook Writer agent — COMPLETED 2026-11-09 08:00 PKT | Friday hook updated 2026-11-16 08:00 PKT | Black Friday hook added 2026-11-23 08:00 PKT | Dec 1-5 Posts 4+5 added 2026-12-01 08:00 PKT | Dec 7-13 Posts 4+5 added 2026-12-08 08:00 PKT | **Dec 14-18 Posts 1-3 added 2026-12-14 08:00 PKT***
+*Updated by: Hook Writer agent — COMPLETED 2026-11-09 08:00 PKT | Friday hook updated 2026-11-16 08:00 PKT | Black Friday hook added 2026-11-23 08:00 PKT | Dec 1-5 Posts 4+5 added 2026-12-01 08:00 PKT | Dec 7-13 Posts 4+5 added 2026-12-08 08:00 PKT | Dec 14-18 Posts 1-3 added 2026-12-14 08:00 PKT | **Dec 14-18 Post 5 (Fri Dec 18) added 2026-12-15 08:00 PKT***
+
+**DEC 14–18 ADDITION (TUESDAY — Post 5 replacement):**
+
+POST 5 (Fri Dec 18) — Overnight Engine Origin / Timezone as product. NEW — Hook: "The timezone that looked like a liability became the product." Formula: Contradiction / reframe. Replaces expired dec11 CPM post (window closed Dec 15, hook also duplicated Post 1). 10 options generated, 3 filtered, 1 final. File: scripts/posts-ready/dec18-fri-overnight-engine-linkedin.md
 
 **DEC 14–18 ADDITIONS (MONDAY — Posts 1, 2, 3):**
 
@@ -242,7 +247,10 @@ Full file: scripts/hooks-this-week.md
 ---
 
 ## Script Writer Decisions
-*Updated by: Script Writer agent — COMPLETE 2026-11-09 08:00 PKT | Friday script added 2026-11-16 08:00 PKT | Black Friday script added 2026-11-23 08:00 PKT | Dec 1-5 Posts 4+5 added 2026-12-01 08:00 PKT | Dec 7-13 Posts 4+5 added 2026-12-08 08:00 PKT | **Dec 14-18 Posts 1-3 added 2026-12-14 08:00 PKT***
+*Updated by: Script Writer agent — COMPLETE 2026-11-09 08:00 PKT | Friday script added 2026-11-16 08:00 PKT | Black Friday script added 2026-11-23 08:00 PKT | Dec 1-5 Posts 4+5 added 2026-12-01 08:00 PKT | Dec 7-13 Posts 4+5 added 2026-12-08 08:00 PKT | Dec 14-18 Posts 1-3 added 2026-12-14 08:00 PKT | **Dec 14-18 Post 5 (Fri Dec 18) added 2026-12-15 08:00 PKT***
+
+DEC 14–18 addition (Tuesday — Post 5 replacement):
+- Post 5 (Fri Dec 18) — Overnight Engine Origin. NEW — Hook: "The timezone that looked like a liability became the product." Scene: hiding FASTECH's Karachi origin, then running the timezone math. Realization: US brands end day at 5-6 PM EST = FASTECH production window opens. Reframe: 10-hour window = Overnight Engine architecture. Question: what "disadvantage" is actually the edge? ~170 words. No client names, FASTECH process only. File: scripts/posts-ready/dec18-fri-overnight-engine-linkedin.md
 
 DEC 14–18 addition (Monday — Posts 1, 2, 3):
 - Post 1 (Mon Dec 14) — December CPM Window. NEW — Hook: "Everyone's taking December off. CPMs just dropped 30%. We're shipping." Scene: November CPM spike vs December 25-35% drop. Realization: December is cheapest testing window of Q4. Reframe: Overnight Engine runs year-round, 11 PM brief → 5 AM delivery. Question: "What are you testing this week?" ~135 words. File: scripts/posts-ready/dec14-mon-cpm-engine-linkedin.md
@@ -273,7 +281,10 @@ Voice checklist: ✅ Short sentences · ✅ No banned words · ✅ Young founder
 ---
 
 ## Designer Decisions
-*Updated by: Designer agent — COMPLETE 2026-11-09 08:30 PKT | Friday brief added 2026-11-16 08:00 PKT | Black Friday brief added 2026-11-23 08:00 PKT | Dec 1-5 Posts 4+5 added 2026-12-01 08:00 PKT | Dec 7-13 Posts 4+5 added 2026-12-08 08:00 PKT | **Dec 14-18 Posts 1-3 added 2026-12-14 08:00 PKT***
+*Updated by: Designer agent — COMPLETE 2026-11-09 08:30 PKT | Friday brief added 2026-11-16 08:00 PKT | Black Friday brief added 2026-11-23 08:00 PKT | Dec 1-5 Posts 4+5 added 2026-12-01 08:00 PKT | Dec 7-13 Posts 4+5 added 2026-12-08 08:00 PKT | Dec 14-18 Posts 1-3 added 2026-12-14 08:00 PKT | **Dec 14-18 Post 5 (Fri Dec 18) added 2026-12-15 08:00 PKT***
+
+DEC 14–18 addition (Tuesday — Post 5 replacement):
+- Post 5 (Fri Dec 18) — Overnight Engine Origin. NEW — Cover: "THE LIABILITY BECAME THE PRODUCT." Subtitle: "Karachi → The Overnight Engine". Cyan glow on "PRODUCT." only (not on "LIABILITY"). Late-night founder/underdog energy. GPT prompt included. File: design/briefs/dec18-fri-overnight-engine-design-brief.md
 
 DEC 14–18 addition (Monday — Posts 1, 2, 3):
 - Post 1 (Mon Dec 14) — December CPM Window. NEW — Cover: "SHIP IN DECEMBER." Subtitle: "The window everyone ignores · closes Dec 15". Calm operator energy, cyan glow on headline. GPT prompt included. File: design/briefs/dec14-mon-cpm-engine-design-brief.md
