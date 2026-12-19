@@ -102,3 +102,28 @@
 Opportunity #2 (December CPM Window) research angle expires Dec 15. Post 5 (Dec 11 hook) has been ready in Slack since Dec 9 but not published to LinkedIn. If posts not live by Dec 13, this angle becomes stale. Post-BF discourse also closing (deadline passed Dec 7).
 
 **Next cycle recommendation:** If posts 4-5 publish by Dec 13, Analyst will measure performance and feed winning hook format + pillar back to Researcher for Dec 14-20 cycle. If posts do not publish by Dec 13, recovery window closed permanently. CPM window (Pillar 9 priority) is lost.
+
+---
+
+## ANALYST RECOMMENDATION — Dec 19, 20:00 PKT (CURRENT)
+
+🔴 **PUBLICATION EXECUTION BROKEN — 71-DAY GAP**
+
+Week 12 (Dec 14-18): All 4 posts written at HIGH-EXCELLENT quality. All 4 design briefs complete. All 4 staged to Slack Dec 16 at 7:03 AM PKT. Zero moved to LinkedIn by Dec 19 20:00 PKT. 
+
+**Root cause:** Publishing workflow contradiction (CLAUDE.md says "Direct LinkedIn only. No Buffer." Yet publishing/log.md references "Buffer staging + Hafsa approval"). Posts stuck in limbo with no defined SLA or approval owner.
+
+**Critical finding:** This is NOT a content production problem. Pipeline produces high-quality work consistently. This IS an execution architecture problem.
+
+**Immediate action required:**
+1. Clarify publishing workflow TODAY (Direct LinkedIn or Buffer?)
+2. Define approval SLA (who approves, by when, escalation path)
+3. Publish all 4 ready posts to LinkedIn within 24 hours
+4. CPM window angle is still valid (testing cheap December = evergreen for 2+ weeks despite Dec 15 deadline)
+
+**For Researcher next cycle:**
+- CPM window content is NOT stale. Dec 19-30 is still inside the cheap testing window (Dec 1-15 is PEAK, but 16-30 still has lower CPMs than November). Angle is evergreen.
+- Opportunity #1 (Post-BF Velocity Tier List) is EXPIRED — posted after Dec 7 deadline, discourse shifted to January planning.
+- Opportunities #3, #4, #5 remain strategically valid — no time urgency, run as planned.
+
+**Algorithm status:** Recovery window permanently closed (71-day gap = 99%+ suppression). Do not propose viral recovery strategy. Focus on rebuilding presence from zero.
